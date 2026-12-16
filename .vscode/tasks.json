@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar y ejecutar Khet",
+            "type": "shell",
+            "command": "/usr/bin/clang++ -std=c++17 -g -Iinclude -I/opt/homebrew/opt/raylib/include src/*.cpp -L/opt/homebrew/opt/raylib/lib -lraylib -o khet && ./khet",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
